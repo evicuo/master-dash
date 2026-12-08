@@ -1,5 +1,6 @@
 plugins {
     java
+    id("com.gradleup.shadow") version "9.6.1"
 }
 
 repositories {
@@ -16,8 +17,4 @@ java {
     toolchain {
         languageVersion = JavaLanguageVersion.of(25)
     }
-}
-
-plugins {
-    id("com.gradleup.shadow") version "9.6.1"
 }

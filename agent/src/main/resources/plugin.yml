@@ -1,4 +1,5 @@
 name: Master-Dash
+description: Master Dash agent
 version: 1.0.0
 main: dev.evicuo.AgentPlugin
 api-version: '26.3'

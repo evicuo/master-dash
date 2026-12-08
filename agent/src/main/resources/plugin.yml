@@ -1,0 +1,5 @@
+name: Master-Dash
+version: 1.0.0
+main: dev.evicuo.AgentPlugin
+api-version: '26.3'
+author: evicuo

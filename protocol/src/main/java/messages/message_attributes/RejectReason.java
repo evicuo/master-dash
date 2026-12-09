@@ -1,0 +1,7 @@
+package messages.message_attributes;
+
+public enum RejectReason {
+    BAD_TOKEN,
+    OUTDATED_VERSION,
+    ALREADY_CONNECTED
+}

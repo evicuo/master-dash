@@ -1,4 +1,4 @@
-package messages.message_attributes;
+package dev.evicuo.protocol.messages.message_attributes;
 
 public enum RejectReason {
     BAD_TOKEN,

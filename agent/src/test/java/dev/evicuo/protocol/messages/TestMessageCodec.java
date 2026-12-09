@@ -1,10 +1,7 @@
-package dev.evicuo.messages;
+package dev.evicuo.protocol.messages;
 
 
-import com.google.gson.Gson;
-import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-import messages.EstablishConnection;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;

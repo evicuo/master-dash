@@ -1,10 +1,13 @@
-package messages.message_attributes;
+package dev.evicuo.protocol.messages.message_attributes;
 
-import messages.ConnectionResult;
-import messages.EstablishConnection;
+import dev.evicuo.protocol.messages.ConnectionResult;
+import dev.evicuo.protocol.messages.EstablishConnection;
 
 import java.util.NoSuchElementException;
 
+/**
+ * Enum which defines the message type of a message
+ */
 public enum MessageType {
     ESTABLISH_CONNECTION("establish_connection", EstablishConnection.class),
     CONNECTION_RESULT("connection_result", ConnectionResult.class);
@@ -25,6 +28,12 @@ public enum MessageType {
         return messageClass;
     }
 
+    /**
+     * Returns a <code>Message Type</code> object from a message type string identifier sent across a JSON string
+     * @param name Message type string identifier retrieved from an encoded JSON string
+     * @return MessageType object
+     * @throws NoSuchElementException
+     */
     public static MessageType fromName(String name) throws NoSuchElementException {
         for(MessageType msg : MessageType.values()){
             if(name.equals(msg.getName())){
@@ -34,6 +43,12 @@ public enum MessageType {
         throw new NoSuchElementException();
     }
 
+    /**
+     * Returns a <code>MessageType</code> object from a Message. Used when encoding said Message
+     * @param message Message object of which the message type string identifier is to be retrieved
+     * @return String identifier of this message
+     * @throws NoSuchElementException
+     */
     public static MessageType fromMessage(Class message) throws NoSuchElementException{
         for(MessageType msg : MessageType.values()){
             if (message.equals(msg.getMessageClass())){

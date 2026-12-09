@@ -1,11 +1,9 @@
-package dev.evicuo.messages;
+package dev.evicuo.protocol.messages;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-import messages.message_attributes.MessageType;
-
-import java.util.NoSuchElementException;
+import dev.evicuo.protocol.messages.message_attributes.MessageType;
 
 /**
  * Helper class to encode/decode messages to/from json strings

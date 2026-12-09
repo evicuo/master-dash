@@ -27,9 +27,6 @@ dependencies {
 	testImplementation("org.springframework.boot:spring-boot-starter-websocket-test")
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 	implementation(project(":protocol"))
-	implementation("com.fasterxml.jackson.core:jackson-core:2.15.2")
-	implementation("com.fasterxml.jackson.core:jackson-databind:2.15.2")
-	implementation("com.fasterxml.jackson.core:jackson-annotations:2.15.2")
 }
 
 tasks.withType<Test> {

@@ -17,6 +17,11 @@ public class ConfigFile {
     private final File file;
     private FileConfiguration config;
 
+    /**
+     * Constructs a single configuration file
+     * @param plugin Instance of this plugin
+     * @param name Name of the configuration file, as specified in resources
+     */
     public ConfigFile(AgentPlugin plugin, String name) {
         this.plugin = plugin;
         this.name = name;
@@ -27,12 +32,24 @@ public class ConfigFile {
         reload();
     }
 
+
+    /**
+     * Returns the configuration of this file
+     * @return
+     */
     public FileConfiguration get() { return config; }
 
+    /**
+     * Reloads this file
+     */
     public void reload() {
         config = YamlConfiguration.loadConfiguration(file);
     }
 
+    /**
+     * Saves this file
+     * Note - NEVER call on main thread
+     */
     public void save() {
         try {
             config.save(file);

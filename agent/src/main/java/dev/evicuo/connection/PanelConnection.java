@@ -36,7 +36,7 @@ public class PanelConnection {
                 .buildAsync(uri, new PanelListener())
                 .thenAccept(ws -> {
             webSocket = ws;
-            plugin.getLogger().info("Connected to panel successfully");
+            plugin.getLogger().info("Handshaking...");
                 })
                 // Unable to establish connection
                 .exceptionally(error -> {
